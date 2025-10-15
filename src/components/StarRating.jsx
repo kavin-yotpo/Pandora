@@ -55,7 +55,7 @@ function StarRating(props) {
                   mode-preview={productid === "" ? "true" : ""}
                 ></div>
               </section>
-
+              {/* 
               <section>
                 <h1>Collections Star Rating</h1>
                 <div
@@ -65,7 +65,7 @@ function StarRating(props) {
                   data-yotpo-section-id="collection"
                   mode-preview={productid === "" ? "true" : ""}
                 ></div>
-              </section>
+              </section> */}
             </div>
           </div>
 
